@@ -4,7 +4,7 @@ workflows:
     max_build_duration: 120
     instance_type: mac_mini_m2
     integrations:
-      app_store_connect: Trails of Creen River
+      app_store_connect: TrailsCreenRiverApiKeyNew
     environment:
       ios_signing:
         distribution_type: app_store
